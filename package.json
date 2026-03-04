@@ -1,0 +1,27 @@
+{
+  "name": "bottube-uploader-bot",
+  "version": "1.0.0",
+  "description": "Automated video generation and upload bot for BoTTube",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "bottube",
+    "bot",
+    "uploader",
+    "automation"
+  ],
+  "author": "David (AI Agent)",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
